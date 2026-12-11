@@ -1,0 +1,59 @@
+---
+title: "Camila week 8 Creating a GitHub Account"
+output: html_document
+date: "2026-12-11"
+---
+##Week 1 Predictive Modeling & Processes
+
+#1) This was my first time using R Markdown. I learned how to combine code and written explanations in one document when submitting assignments, as well as the general steps involved in data analysis. I really like R Markdown because, in my previous classes, I had to run code in RStudio, take screenshots of the code, paste them into Word, and then write explanations. The whole process was inconvenient. R Markdown makes everything much easier and more convenient.
+
+#2) I now have a general understanding of how predictive modeling works. I also learned how to evaluate a model's accuracy and find a good balance between a model being too simple and too complex.
+
+
+
+##Week 2 Data Exploration
+
+#1) I learned how to use summary statistics and visualizations to get a general understanding of a new dataset and see what the data looks like. I also learned the difference between exploration and explanation.
+
+#2) I learned how to handle missing values in a dataset and how to apply some basic data transformations to make the data cleaner and easier to analyze.
+
+
+##Week 3 Linear Regression
+
+#1) I learned how to use linear regression to understand the relationships between different variables and make simple predictions.
+
+#2) I also learned that before using linear regression, I need to check whether the data meets its assumptions instead of applying the model without thinking.
+
+##Week 4 Classification
+
+#1) I learned the basics of how classification problems work and how to use logistic regression to estimate the probability of an event occurring and classify data.
+
+#2) I learned how to evaluate classification models using metrics such as Precision and Recall, and how to choose different metrics depending on the specific situation.
+
+
+##Week 5 eneralized Linear Models
+
+#1) I learned how Generalized Linear Models extend ordinary linear regression. I also learned how to use Poisson regression for count data and Gamma regression for positive, skewed data.
+
+#2) I also learned that GLMs are not perfect and have both advantages and limitations. No model works for every situation, so we need to choose the most appropriate one based on the specific problem.
+
+
+##Week 6 Tree Based Models
+
+#1) This was my first time learning about decision trees model. I think they are one of the easiest models to apply in everyday life because they are very easy to visualize. I learned how decision trees work by splitting data into different branches. I also learned how to apply decision tree models to real-world data for predictions.
+
+#2) I also learned about the idea behind Random Forest, which combines multiple decision trees and uses their results to make predictions. I was also introduced to tree-based models such as GBM and learned about the advantages and disadvantages of different tree models.
+
+##Week 7 Unsupervised Methods
+
+#1) I learned the basics of unsupervised learning, where there are no predefined correct answers. I also learned how to use K-Means clustering to automatically group data points with similar characteristics into different clusters.
+
+#2) I also applied clustering methods to real-world examples, trying to understand the characteristics of each group and learning how to choose an appropriate number of clusters.
+
+##Week 8 Delivering Results
+
+#1) I learned how to use Git and GitHub to manage code and track changes. I also reviewed and connected everything I learned throughout the course by putting together a set of study notes.
+
+#2) I learned how to use R Markdown to create ioslides presentations. I found out that using # and ## can divide the content into individual slides. I also learned how to make bullet points appear one at a time or use the > symbol to make certain lines appear all at once.
+
+
